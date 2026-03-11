@@ -1,0 +1,352 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="AppZone Blog – Latest news, tips, and insights about apps, technology and app development." />
+    <title>Blog – AppZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="az-navbar navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="assets/img/icons/ico-verified.png" alt="AppZone"
+                        width="32" class="me-2">AppZone</a>
+                <div class="d-flex align-items-center gap-2 d-lg-none ms-auto">
+                    <button class="theme-toggle" aria-label="Toggle theme"></button>
+                    <button class="btn border-0 p-0" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i
+                            class="bi bi-list fs-4" style="color:var(--text)"></i></button>
+                </div>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto gap-1">
+ <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+ <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+ <li class="nav-item dropdown">
+ <a class="nav-link dropdown-toggle" href="#" role="button"
+ data-bs-toggle="dropdown">Apps</a>
+ <ul class="dropdown-menu border-0 shadow-lg"
+ style="background:var(--surface);border-radius:var(--radius-lg)!important;min-width:220px;padding:8px;">
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-education.png" alt="Education" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Education
+ Apps</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#info"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-news.png" alt="News" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Info &amp; News</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#entertain"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-games.png" alt="Entertainment" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Entertainment</a></li>
+ <li><a class="dropdown-item rounded-2" href="services.html#productivity"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-productivity.png" alt="Productivity" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Productivity</a>
+ </li>
+ </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="theme-toggle" aria-label="Toggle theme"></button>
+                        <a href="login.html"
+                            class="nav-auth-btn text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="border:2px solid var(--primary);color:var(--primary);font-size:.88rem;">Login</a>
+                        <a href="register.html"
+                            class="nav-auth-btn filled text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="background:var(--primary);color:#fff;border:2px solid var(--primary);font-size:.88rem;">Sign
+                            Up</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="offcanvas offcanvas-end az-offcanvas" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="28"
+                    class="me-2">AppZone</h5><button type="button" class="btn-close"
+                data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <nav>
+                <a href="index.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> Home 1</a>
+                <a href="home-2.html" class="nav-link d-block"><img src="assets/img/icons/ico-fast.png" width="18"
+                        class="me-2"> Home 2</a>
+                <a href="services.html" class="nav-link d-block"><img src="assets/img/icons/cat-productivity.png"
+                        width="18" class="me-2" loading="lazy"> Apps &amp; Services</a>
+                <a href="about.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> About</a>
+                <a href="blog.html" class="nav-link d-block active"><img src="assets/img/icons/cat-news.png" width="18"
+                        class="me-2" loading="lazy"> Blog</a>
+                <a href="pricing.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Pricing</a>
+                <a href="contact.html" class="nav-link d-block"><img src="assets/img/icons/ico-users.png" width="18"
+                        class="me-2" loading="lazy"> Contact</a>
+                <a href="dashboard.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Dashboard</a>
+                <hr style="border-color:var(--border);margin:16px 0;">
+                <div class="d-flex flex-column gap-2"><a href="login.html"
+                        class="btn-outline-custom text-center">Login</a><a href="register.html"
+                        class="btn-primary-custom text-center justify-content-center">Sign Up</a></div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-tag">📝 AppZone Blog</span>
+                <h1 class="mt-2">News, Tips &amp; App Insights</h1>
+                <p class="text-muted mt-2 mx-auto" style="max-width:500px;">Stay up to date with the latest in tech, app
+                    reviews, and developer stories.</p>
+                <!-- Search -->
+                <div class="row justify-content-center mt-4">
+                    <div class="col-md-6">
+                        <div class="search-bar">
+                            <i class="bi bi-search"></i>
+                            <input type="text" id="blog-search" placeholder="Search articles..."
+                                aria-label="Search blog posts" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <!-- Filter -->
+                <div class="cat-filter justify-content-center mb-5 reveal">
+                    <button class="cat-btn active" data-filter="all">All</button>
+                    <button class="cat-btn" data-filter="tips">Tips</button>
+                    <button class="cat-btn" data-filter="news">News</button>
+                    <button class="cat-btn" data-filter="reviews">Reviews</button>
+                    <button class="cat-btn" data-filter="dev">Developers</button>
+                </div>
+
+                <!-- Featured Post -->
+                <div class="blog-card-wrapper reveal mb-4" data-cat="news">
+                    <div class="az-card"
+                        style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;border-color:rgba(var(--primary-rgb),.25);background:rgba(var(--primary-rgb),.03);">
+                        <div
+                            style="width:280px;height:190px;background:linear-gradient(135deg,rgba(var(--primary-rgb),.12),rgba(var(--secondary-rgb),.08));border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                            <img src="assets/img/icons/ico-verified.png" alt="" width="120">
+                        </div>
+                        <div style="flex:1;min-width:200px;">
+                            <span class="tag tag-primary mb-2">Featured · News</span>
+                            <h3 style="font-weight:800;margin:8px 0;">AppZone Reaches 150 Million Users — What This
+                                Means for Developers</h3>
+                            <p class="text-muted small mb-3">With our platform hitting a new milestone, we explore the
+                                massive opportunity it creates for indie developers and enterprise apps alike.</p>
+                            <div class="d-flex align-items-center gap-3 flex-wrap">
+                                <span class="text-muted small"><i class="bi bi-calendar3"></i> March 1, 2026</span>
+                                <span class="text-muted small"><i class="bi bi-clock"></i> 5 min read</span>
+                                <span class="text-muted small"><i class="bi bi-person"></i> Alex Rivera</span>
+                            </div>
+                            <a href="blog-details.html" class="btn-primary-custom mt-3"
+                                style="padding:8px 20px;font-size:.88rem;">Read More <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog grid -->
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal" data-cat="tips">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(var(--secondary-rgb),.15),rgba(var(--primary-rgb),.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/cat-games.png" alt="" width="100" loading="lazy">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat">Tips</span>
+                                <h5 class="blog-title">10 Gaming Apps That Will Replace Your Console in 2026</h5>
+                                <p class="text-muted small mb-3">We tried 50+ mobile games to find the ones that
+                                    actually deliver console-quality experiences on your phone.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Feb 22, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal delay-1" data-cat="dev">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(var(--tertiary-rgb),.15),rgba(var(--secondary-rgb),.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/cat-productivity.png" alt="" width="100" loading="lazy">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat"
+                                    style="background:rgba(var(--tertiary-rgb),.1);color:var(--tertiary);">Developers</span>
+                                <h5 class="blog-title">How to Get 10K Downloads in Your First Month on AppZone</h5>
+                                <p class="text-muted small mb-3">Insider tips from our top developers on optimizing your
+                                    app listing, screenshots, and description.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Feb 18, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal delay-2" data-cat="reviews">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(var(--primary-rgb),.15),rgba(var(--tertiary-rgb),.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/cat-education.png" alt="" width="100" loading="lazy">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat"
+                                    style="background:rgba(16,185,129,.1);color:#10b981;">Reviews</span>
+                                <h5 class="blog-title">EduLearn Pro vs LinguaFast: Which Learning App Wins?</h5>
+                                <p class="text-muted small mb-3">We put the two biggest education apps head-to-head in a
+                                    comprehensive review covering every feature.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Feb 14, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal" data-cat="news">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(253,126,20,.15),rgba(var(--primary-rgb),.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/cat-news.png" alt="" width="100" loading="lazy">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat" style="background:rgba(253,126,20,.1);color:#fd7e14;">News</span>
+                                <h5 class="blog-title">AppZone Launches Premium Developer Program with Revenue Sharing
+                                </h5>
+                                <p class="text-muted small mb-3">Developers on the premium plan can now earn 90% revenue
+                                    share — the highest in the industry.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Feb 10, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal delay-1" data-cat="tips">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(var(--secondary-rgb),.15),rgba(16,185,129,.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/cat-health.png" alt="" width="100" loading="lazy">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat">Tips</span>
+                                <h5 class="blog-title">5 Health Apps That Are Actually Worth Downloading</h5>
+                                <p class="text-muted small mb-3">From sleep tracking to mental wellness, these apps have
+                                    genuinely improved our team's health routines.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Feb 5, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 blog-card-wrapper reveal delay-2" data-cat="dev">
+                        <div class="blog-card">
+                            <div
+                                style="height:200px;background:linear-gradient(135deg,rgba(var(--primary-rgb),.12),rgba(245,158,11,.08));display:flex;align-items:center;justify-content:center;">
+                                <img src="assets/img/icons/ico-verified.png" alt="" width="100">
+                            </div>
+                            <div class="blog-body">
+                                <span class="blog-cat"
+                                    style="background:rgba(var(--tertiary-rgb),.1);color:var(--tertiary);">Developers</span>
+                                <h5 class="blog-title">The Complete Guide to AppZone ASO in 2026</h5>
+                                <p class="text-muted small mb-3">App Store Optimization is changing fast. Here's
+                                    everything you need to rank #1 in your category.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="blog-meta"><i class="bi bi-calendar3"></i> Jan 28, 2026</span>
+                                    <a href="blog-details.html" class="text-primary fw-semibold small">Read <i
+                                            class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="d-flex justify-content-center mt-5 reveal">
+                    <nav aria-label="Blog pagination">
+                        <ul class="pagination gap-1"
+                            style="--bs-pagination-border-color:var(--border);--bs-pagination-color:var(--text-muted);--bs-pagination-bg:var(--surface);--bs-pagination-hover-bg:rgba(var(--primary-rgb),.08);--bs-pagination-hover-color:var(--primary);--bs-pagination-focus-box-shadow:none;">
+                            <li class="pagination-item"><a class="page-link rounded-2" href="#"><i
+                                        class="bi bi-chevron-left"></i></a></li>
+                            <li class="pagination-item"><a class="page-link rounded-2 active" href="#"
+                                    style="background:var(--primary);color:#fff;border-color:var(--primary);">1</a></li>
+                            <li class="pagination-item"><a class="page-link rounded-2" href="#">2</a></li>
+                            <li class="pagination-item"><a class="page-link rounded-2" href="#">3</a></li>
+                            <li class="pagination-item"><a class="page-link rounded-2" href="#"><i
+                                        class="bi bi-chevron-right"></i></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="az-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32"
+                            class="me-2">AppZone</div>
+                    <p class="footer-desc">Your ultimate app discovery platform.</p>
+                    <div class="social-icons"><a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a><a
+                            href="#" class="social-icon"><i class="bi bi-facebook"></i></a><a href="#"
+                            class="social-icon"><i class="bi bi-instagram"></i></a><a href="#" class="social-icon"><i
+                                class="bi bi-linkedin"></i></a></div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="services.html">Apps</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Support</h6>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="service-details.html">App Details</a></li>
+                        <li><a href="404.html">404</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h6>Newsletter</h6>
+                    <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:14px;">Get weekly app picks.</p>
+                    <form class="newsletter-form" onsubmit="return false;"><input type="email"
+                            placeholder="Your email" /><button type="submit"><i class="bi bi-send-fill"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2"><span>© 2026
+                    <strong>AppZone</strong>. All rights reserved.</span></div>
+        </div>
+    </footer>
+    <button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

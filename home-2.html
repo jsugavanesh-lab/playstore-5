@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="AppZone – Experience the future of app discovery with incredible animations and an exciting new way to explore apps." />
+    <title>AppZone – Next-Gen App Store Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>
+        /* Extra styles specific to home-2 */
+        .h2-hero {
+            min-height: 100vh;
+            background: var(--bg);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .h2-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 20% 50%, rgba(108, 92, 231, .08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 206, 255, .05) 0%, transparent 50%),
+                radial-gradient(ellipse at 60% 90%, rgba(253, 121, 168, .05) 0%, transparent 50%);
+        }
+
+        .glitch-text {
+            position: relative;
+            display: inline-block;
+        }
+
+        .glitch-text::before,
+        .glitch-text::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glitch-text::before {
+            left: 2px;
+            animation: glitch-1 3s infinite linear;
+            clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+        }
+
+        .glitch-text::after {
+            left: -2px;
+            animation: glitch-2 3s infinite linear;
+            clip-path: polygon(0 55%, 100% 55%, 100% 100%, 0 100%);
+        }
+
+        @keyframes glitch-1 {
+
+            0%,
+            90%,
+            100% {
+                transform: translate(0);
+            }
+
+            92% {
+                transform: translate(-3px, 1px);
+            }
+
+            94% {
+                transform: translate(3px, -1px);
+            }
+
+            96% {
+                transform: translate(-2px, 2px);
+            }
+        }
+
+        @keyframes glitch-2 {
+
+            0%,
+            90%,
+            100% {
+                transform: translate(0);
+            }
+
+            92% {
+                transform: translate(3px, -1px);
+            }
+
+            94% {
+                transform: translate(-3px, 1px);
+            }
+
+            96% {
+                transform: translate(2px, -2px);
+            }
+        }
+
+        .neon-card {
+            background: rgba(var(--surface-rgb), .7);
+            border: 1px solid rgba(108, 92, 231, .15);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        [data-theme="dark"] .neon-card {
+            background: rgba(26, 23, 48, .7);
+            border-color: rgba(255, 255, 255, .1);
+        }
+
+        .neon-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .neon-card:hover::before {
+            opacity: 1;
+        }
+
+        .neon-card:hover {
+            border-color: rgba(108, 92, 231, .4);
+            box-shadow: 0 0 40px rgba(108, 92, 231, .2), 0 0 80px rgba(0, 206, 255, .1);
+            transform: translateY(-6px);
+        }
+
+        .neon-text {
+            color: var(--text);
+        }
+
+        .neon-text-muted {
+            color: var(--text-muted);
+        }
+
+        .orbit-rings {
+            position: absolute;
+            right: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 520px;
+            height: 520px;
+            display: none;
+        }
+
+        @media (min-width: 1200px) {
+            .orbit-rings {
+                display: block;
+            }
+        }
+
+        .ring {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid rgba(108, 92, 231, .15);
+        }
+
+        .ring-1 {
+            inset: 60px;
+            animation: spin 20s linear infinite;
+        }
+
+        .ring-2 {
+            inset: 30px;
+            animation: spin 15s linear infinite reverse;
+        }
+
+        .ring-3 {
+            inset: 0;
+            animation: spin 30s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .orbit-dot {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary);
+            box-shadow: 0 0 12px 3px rgba(108, 92, 231, .6);
+        }
+
+        .orbit-dot-2 {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--secondary);
+            box-shadow: 0 0 10px 3px rgba(0, 206, 255, .6);
+        }
+
+        .center-sphere {
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            box-shadow: 0 0 60px rgba(108, 92, 231, .5);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            font-size: .78rem;
+            font-weight: 600;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(-8px);
+            }
+        }
+
+        [data-theme="light"] .h2-hero {
+            background: linear-gradient(135deg, var(--bg) 0%, var(--surface-2) 100%);
+        }
+
+        /* Bento grid */
+        .bento-grid {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto;
+        }
+
+        .bento-1 {
+            grid-column: span 2;
+        }
+
+        .bento-tall {
+            grid-row: span 2;
+        }
+
+        @media (max-width: 991px) {
+            .bento-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .bento-1 {
+                grid-column: span 2;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bento-1 {
+                grid-column: span 1;
+            }
+        }
+        /* Bento Features background */
+        #features {
+            background: var(--bg) !important;
+        }
+
+        /* Footer (light) */
+        .h2-footer {
+            background: var(--surface) !important;
+            border-top: 1px solid var(--border) !important;
+        }
+
+        .h2-footer .footer-brand, .h2-footer h6 {
+            color: var(--text) !important;
+        }
+
+        .h2-footer .newsletter-form input {
+            background: var(--surface-2) !important;
+            border-color: var(--border) !important;
+            color: var(--text) !important;
+        }
+    </style>
+</head>
+
+<body class="loading">
+
+    <!-- Preloader -->
+    <div class="az-preloader">
+
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <!-- NAVBAR (same) -->
+    <header>
+        <nav class="az-navbar navbar navbar-expand-lg" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand py-0" href="index.html"
+                    style="color:var(--primary);font-weight:800;display:flex;align-items:center;">
+                    <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32" class="me-2">
+                    AppZone
+                </a>
+                <div class="d-flex align-items-center gap-2 d-lg-none ms-auto">
+                    <button class="theme-toggle" aria-label="Toggle theme"></button>
+                    <button class="btn border-0 p-0" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenu">
+                        <i class="bi bi-list fs-4" style="color:var(--text)"></i>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto gap-1">
+ <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+ <li class="nav-item"><a class="nav-link  active" href="home-2.html">Home 2</a></li>
+ <li class="nav-item dropdown">
+ <a class="nav-link dropdown-toggle" href="#" role="button"
+ data-bs-toggle="dropdown">Apps</a>
+ <ul class="dropdown-menu border-0 shadow-lg"
+ style="background:var(--surface);border-radius:var(--radius-lg)!important;min-width:220px;padding:8px;">
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-education.png" alt="Education" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Education
+ Apps</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#info"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-news.png" alt="News" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Info &amp; News</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#entertain"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-games.png" alt="Games" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Entertainment</a></li>
+ <li><a class="dropdown-item rounded-2" href="services.html#productivity"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-productivity.png" alt="Productivity" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Productivity</a>
+ </li>
+ </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="theme-toggle" aria-label="Toggle theme"></button>
+                        <a href="login.html"
+                            class="nav-auth-btn text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="border:2px solid var(--primary);color:var(--primary);font-size:.88rem;">Login</a>
+                        <a href="register.html"
+                            class="nav-auth-btn filled text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="background:var(--primary);color:#fff;border:2px solid var(--primary);font-size:.88rem;">Sign
+                            Up</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="offcanvas offcanvas-end az-offcanvas" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="34" class="me-2">AppZone</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <nav>
+                <a href="index.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> Home 1</a>
+                <a href="home-2.html" class="nav-link d-block active"><img src="assets/img/icons/ico-fast.png" width="18"
+                        class="me-2"> Home 2</a>
+                <a href="services.html" class="nav-link d-block"><img src="assets/img/icons/cat-productivity.png"
+                        width="18" class="me-2" loading="lazy"> Apps &amp; Services</a>
+                <a href="about.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> About</a>
+                <a href="blog.html" class="nav-link d-block"><img src="assets/img/icons/cat-news.png" width="18"
+                        class="me-2" loading="lazy"> Blog</a>
+                <a href="pricing.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Pricing</a>
+                <a href="contact.html" class="nav-link d-block"><img src="assets/img/icons/ico-users.png" width="18"
+                        class="me-2" loading="lazy"> Contact</a>
+                <a href="dashboard.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Dashboard</a>
+                <hr style="border-color:var(--border);margin:16px 0;">
+                <div class="d-flex flex-column gap-2">
+                    <a href="login.html" class="btn-outline-custom text-center">Login</a>
+                    <a href="register.html" class="btn-primary-custom text-center justify-content-center">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== HERO – DARK ANIMATED ===== -->
+        <section id="hero" class="hero-section hero-gradient reveal">
+            <!-- Particle field -->
+            <div class="particle-field" id="particles"></div>
+
+            <!-- Orbit rings decoration -->
+            <div class="orbit-rings">
+                <div class="ring ring-1">
+                    <div class="orbit-dot" style="top:0;   left:50%;transform:translate(-50%,-50%);"></div>
+                    <div class="orbit-dot-2" style="bottom:0;left:50%;transform:translate(-50%,50%);"></div>
+                </div>
+                <div class="ring ring-2">
+                    <div class="orbit-dot"
+                        style="top:50%;right:0;transform:translate(50%,-50%);background:var(--tertiary);box-shadow:0 0 12px 3px rgba(253,121,168,.6);">
+                    </div>
+                </div>
+                <div class="ring ring-3"></div>
+                <div class="center-sphere"><img src="assets/img/icons/ico-picks.png" alt="Featured" width="80" loading="lazy"></div>
+            </div>
+
+            <div class="container position-relative" style="z-index:2;">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="d-flex align-items-center gap-2 mb-4 animate-fade-up">
+                            <span
+                                style="display:inline-flex;align-items:center;gap:8px;background:rgba(108,92,231,.12);border:1px solid rgba(108,92,231,.3);color:var(--primary);padding:6px 16px;border-radius:999px;font-size:.82rem;font-weight:700;">
+                                <span
+                                    style="width:6px;height:6px;background:var(--primary);border-radius:50%;animation:pulse-ring 1.5s ease infinite;"></span>
+                                Live · 150M+ Downloads Today
+                            </span>
+                        </div>
+                        <h1 class="hero-title animate-fade-up delay-1" style="color:var(--text);">
+                            The Future of
+                            <br>
+                            <span class="glitch-text" data-text="App Discovery"
+                                style="background:linear-gradient(135deg,var(--primary),var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">App
+                                Discovery</span>
+                        </h1>
+                        <p class="hero-sub neon-text-muted animate-fade-up delay-2">
+                            Experience app browsing like never before. AI-curated picks,
+                            lightning speed, and an interface built for the next billion users.
+                        </p>
+
+                        <!-- Typewriter -->
+                        <div class="animate-fade-up delay-3 mb-4"
+                            style="font-size:1.2rem;font-weight:600;color:var(--text-muted);">
+                            Find the best
+                            <span class="typewriter-text typewriter"
+                                data-words='["Games \uD83C\uDFAE","Learning Apps \uD83C\uDF93","Productivity Tools \u26A1","Entertainment \uD83C\uDFAC","Health Apps \uD83D\uDCAA"]'></span>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-3 animate-fade-up delay-4">
+                            <a href="services.html" class="btn-primary-custom"
+                                style="padding:14px 32px;font-size:1rem;">Explore Apps <i
+                                    class="bi bi-arrow-right-circle-fill"></i></a>
+                            <a href="register.html" class="btn-outline-custom"
+                                style="padding:14px 32px;font-size:1rem;border-color:var(--border);color:var(--text);">Submit
+                                Your App</a>
+                        </div>
+
+                        <!-- Live stats bar -->
+                        <div class="d-flex flex-wrap gap-4 mt-5 animate-fade-up" style="animation-delay:.6s">
+                            <div style="color:var(--text-muted);font-size:.85rem;">
+                                <div style="font-size:1.4rem;font-weight:900;color:var(--text);">2.5M+</div>
+                                <div>Apps Available</div>
+                            </div>
+                            <div style="color:var(--text-muted);font-size:.85rem;">
+                                <div style="font-size:1.4rem;font-weight:900;color:var(--text);">150M+</div>
+                                <div>Active Users</div>
+                            </div>
+                            <div style="color:var(--text-muted);font-size:.85rem;">
+                                <div style="font-size:1.4rem;font-weight:900;color:var(--text);">4.9\u2605</div>
+                                <div>Average Rating</div>
+                            </div>
+                            <div style="color:var(--text-muted);font-size:.85rem;">
+                                <div style="font-size:1.4rem;font-weight:900;color:var(--text);">$0</div>
+                                <div>To Get Started</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Features -->
+        <section id="features" style="background:var(--bg);padding:100px 0;">
+            <div class="container">
+                <div class="text-center mb-5 reveal">
+                    <span class="section-tag" style="background:rgba(108,92,231,.08);color:var(--primary);">Why AppZone?</span>
+                    <h2 class="section-title" style="color:var(--text);">Experience Innovation</h2>
+                </div>
+                <div class="bento-grid">
+                    <div class="neon-card bento-1 reveal">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="assets/img/icons/bento_ai_discovery_1773197781442.png" alt="AI Discovery" 
+                                style="width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(108, 92, 231, .4));">
+                            <h4 class="mb-0" style="color:var(--text); font-weight:700;">AI-Powered Discovery</h4>
+                        </div>
+                        <p class="neon-text-muted mb-0">Our neural network analyzes your preferences to suggest the perfect apps before you even know you need them.</p>
+                    </div>
+                    <div class="neon-card bento-tall reveal delay-1">
+                        <div class="mb-4 text-center">
+                            <img src="assets/img/icons/bento_enterprise_safety_1773197802102.png" alt="Enterprise Safety" 
+                                style="width:100px;height:100px;object-fit:contain;filter:drop-shadow(0 0 15px rgba(0, 206, 255, .4));">
+                        </div>
+                        <h4 style="color:var(--text); font-weight:700;" class="text-center">Enterprise Safety</h4>
+                        <p class="neon-text-muted text-center">Military-grade security scanning for every single app. We protect your data across 180 countries.</p>
+                    </div>
+                    <div class="neon-card reveal delay-2">
+                        <div class="mb-3">
+                            <img src="assets/img/icons/bento_lightning_fast_1773197818718.png" alt="Lightning Fast" 
+                                style="width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(253, 121, 168, .4));">
+                        </div>
+                        <h4 style="color:var(--text); font-weight:700;">Lightning Fast</h4>
+                        <p class="neon-text-muted">Optimized delivery network ensures downloads are 5x faster than competitors.</p>
+                    </div>
+                    <div class="neon-card reveal delay-3">
+                        <div class="mb-3">
+                            <img src="assets/img/icons/bento_global_reach_1773197837452.png" alt="Global Reach" 
+                                style="width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(0, 206, 255, .4));">
+                        </div>
+                        <h4 style="color:var(--text); font-weight:700;">Global Reach</h4>
+                        <p class="neon-text-muted">Supporting 50+ languages and localized payment methods worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (Adaptive) -->
+    <footer class="h2-footer" style="background:var(--surface);padding:80px 0 30px;border-top:1px solid var(--border);">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Brand -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand mb-3" style="color:var(--primary);font-weight:800;font-size:1.5rem;display:flex;align-items:center;">
+                        <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32" class="me-2"> AppZone
+                    </div>
+                    <p class="neon-text-muted">Your ultimate app discovery platform. Find, install, and share the best apps for every device, every need.</p>
+                    <div class="social-icons d-flex gap-3 mt-4">
+                        <a href="#" class="neon-text-muted fs-5 text-decoration-none" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="neon-text-muted fs-5 text-decoration-none" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="neon-text-muted fs-5 text-decoration-none" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="neon-text-muted fs-5 text-decoration-none" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="neon-text-muted fs-5 text-decoration-none" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <!-- Company -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6 class="mb-4" style="color:var(--text);">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="neon-text-muted text-decoration-none small d-block mb-2">About Us</a></li>
+                        <li><a href="blog.html" class="neon-text-muted text-decoration-none small d-block mb-2">Blog</a></li>
+                        <li><a href="services.html" class="neon-text-muted text-decoration-none small d-block mb-2">Services</a></li>
+                        <li><a href="pricing.html" class="neon-text-muted text-decoration-none small d-block mb-2">Pricing</a></li>
+                        <li><a href="dashboard.html" class="neon-text-muted text-decoration-none small d-block mb-2">Dashboard</a></li>
+                    </ul>
+                </div>
+                <!-- Support -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6 class="mb-4" style="color:var(--text);">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="contact.html" class="neon-text-muted text-decoration-none small d-block mb-2">Contact Us</a></li>
+                        <li><a href="service-details.html" class="neon-text-muted text-decoration-none small d-block mb-2">App Details</a></li>
+                        <li><a href="404.html" class="neon-text-muted text-decoration-none small d-block mb-2">404 Page</a></li>
+                        <li><a href="coming-soon.html" class="neon-text-muted text-decoration-none small d-block mb-2">Coming Soon</a></li>
+                        <li><a href="#" class="neon-text-muted text-decoration-none small d-block mb-2">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="mb-4" style="color:var(--text);">Stay Updated</h6>
+                    <p class="neon-text-muted small mb-4">Get weekly app recommendations and platform updates in your inbox.</p>
+                    <form class="newsletter-form" onsubmit="return false;" style="position:relative;max-width:320px;">
+                        <input type="email" placeholder="Your email address" 
+                            style="width:100%;padding:12px 50px 12px 18px;background:var(--surface-2);border:1px solid var(--border);border-radius:30px;color:var(--text);font-size:.88rem;outline:none;" />
+                        <button type="submit" 
+                            style="position:absolute;right:5px;top:5px;width:38px;height:38px;background:var(--primary);border:none;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;transition:var(--transition);">
+                            <i class="bi bi-send-fill" style="font-size:.9rem;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="pt-5 mt-5 border-top border-opacity-10 d-flex flex-wrap justify-content-between align-items-center gap-3" style="border-color:var(--border) !important;">
+                <span class="neon-text-muted small">© 2026 <strong>AppZone</strong>. All rights reserved.</span>
+                <div class="d-flex gap-4">
+                    <a href="#" class="neon-text-muted small text-decoration-none">Privacy Policy</a>
+                    <a href="#" class="neon-text-muted small text-decoration-none">Terms of Service</a>
+                    <a href="#" class="neon-text-muted small text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

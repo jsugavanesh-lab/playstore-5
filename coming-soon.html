@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Coming Soon – Something awesome is in the works at AppZone. Join the waitlist to be first." />
+    <title>Coming Soon – AppZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>
+        /* Animated stars background */
+        .coming-bg {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 0%, rgba(var(--primary-rgb), .18) 0%, var(--bg) 60%);
+            overflow: hidden;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .star {
+            position: absolute;
+            background: var(--primary);
+            border-radius: 50%;
+            animation: twinkle var(--dur, 4s) ease-in-out infinite;
+            opacity: 0;
+        }
+
+        @keyframes twinkle {
+
+            0%,
+            100% {
+                opacity: 0;
+                transform: scale(.6);
+            }
+
+            50% {
+                opacity: var(--op, .5);
+                transform: scale(1);
+            }
+        }
+
+        .coming-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .countdown-grid {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 32px 0;
+        }
+
+        .countdown-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 20px 24px;
+            min-width: 90px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .countdown-box::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(var(--primary-rgb), .06), transparent);
+            pointer-events: none;
+        }
+
+        .countdown-num {
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1;
+            font-feature-settings: "tnum";
+            font-variant-numeric: tabular-nums;
+        }
+
+        .countdown-label {
+            font-size: .75rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            margin-top: 6px;
+        }
+
+        .progress-steps {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 24px 0;
+        }
+
+        .progress-step {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: .82rem;
+        }
+
+        .progress-step-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .68rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="coming-bg" id="starsContainer"></div>
+
+    <div class="coming-container">
+        <!-- Controls -->
+        <div style="position:fixed;top:20px;right:20px;display:flex;gap:8px;z-index:10;">
+            <button class="theme-toggle" aria-label="Toggle theme"></button>
+            <a href="index.html" class="btn-outline-custom" style="padding:8px 14px;font-size:.82rem;"><i
+                    class="bi bi-house"></i> Home 1</a>
+        </div>
+
+        <!-- Logo -->
+        <a href="index.html" class="text-decoration-none mb-5" style="display:inline-flex;align-items:center;gap:10px;">
+            <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="52">
+            <span style="font-size:1.6rem;font-weight:900;color:var(--text);">AppZone</span>
+        </a>
+
+        <!-- Headline -->
+        <span class="section-tag"><img src="assets/img/icons/ico-verified.png" alt="" width="20" class="me-1"> Big
+            Things Ahead</span>
+        <h1
+            style="font-size:clamp(2rem,6vw,3.5rem);font-weight:900;margin:16px 0;background:linear-gradient(135deg,var(--primary),var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+            Something Awesome<br>Is Coming</h1>
+        <p class="text-muted" style="max-width:480px;font-size:1.05rem;line-height:1.7;">We're building the next major
+            version of AppZone — with AI-powered discovery, real-time collaboration tools, and the world's largest
+            verified app marketplace.</p>
+
+        <!-- Countdown -->
+        <div class="countdown-grid">
+            <div class="countdown-box">
+                <div class="countdown-num" id="cd-days">00</div>
+                <div class="countdown-label">Days</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-num" id="cd-hrs">00</div>
+                <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-num" id="cd-min">00</div>
+                <div class="countdown-label">Minutes</div>
+            </div>
+            <div class="countdown-box">
+                <div class="countdown-num" id="cd-sec">00</div>
+                <div class="countdown-label">Seconds</div>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-steps">
+            <div class="progress-step">
+                <div class="progress-step-icon" style="background:rgba(16,185,129,.15);color:#10b981;"><i
+                        class="bi bi-check-lg"></i></div>
+                <span>Planning</span>
+            </div>
+            <div class="progress-step">
+                <div class="progress-step-icon" style="background:rgba(16,185,129,.15);color:#10b981;"><i
+                        class="bi bi-check-lg"></i></div>
+                <span>Design</span>
+            </div>
+            <div class="progress-step">
+                <div class="progress-step-icon" style="background:rgba(var(--primary-rgb),.15);color:var(--primary);"><i
+                        class="bi bi-code-slash"></i></div>
+                <span style="font-weight:700;color:var(--primary);">Development</span>
+            </div>
+            <div class="progress-step" style="opacity:.5;">
+                <div class="progress-step-icon" style="background:var(--surface-2);color:var(--text-muted);"><i
+                        class="bi bi-rocket-takeoff"></i></div>
+                <span>Launch</span>
+            </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div style="width:100%;max-width:440px;margin-bottom:32px;">
+            <div
+                style="display:flex;justify-content:space-between;font-size:.8rem;color:var(--text-muted);margin-bottom:6px;">
+                <span>Development Progress</span><span style="color:var(--primary);font-weight:700;">73%</span>
+            </div>
+            <div style="background:var(--border);border-radius:999px;height:8px;overflow:hidden;">
+                <div
+                    style="width:73%;height:100%;background:linear-gradient(90deg,var(--primary),var(--secondary));border-radius:999px;animation:loading-bar 2s ease-in-out;">
+                </div>
+            </div>
+        </div>
+        <style>
+            @keyframes loading-bar {
+                from {
+                    width: 0;
+                }
+
+                to {
+                    width: 73%;
+                }
+            }
+        </style>
+
+        <!-- Waitlist Form -->
+        <div class="az-card" style="max-width:460px;width:100%;background:var(--surface);">
+            <h5 style="font-weight:800;margin-bottom:4px;">🔔 Join the Waitlist</h5>
+            <p class="text-muted small mb-16" style="margin-bottom:16px;">Be the first to know when we launch. No spam,
+                ever.</p>
+            <form class="newsletter-form waitlist-form" onsubmit="handleWaitlist(event);" style="gap:8px;">
+                <input type="email" id="waitlist-email" placeholder="Your email address" required
+                    style="flex:1;padding:11px 16px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius-md);color:var(--text);font-size:.88rem;outline:none;">
+                <button type="submit" class="btn-primary-custom" style="padding:11px 20px;white-space:nowrap;"
+                    id="waitlist-btn">Notify Me <i class="bi bi-send-fill"></i></button>
+            </form>
+            <div id="waitlist-success"
+                style="display:none;text-align:center;padding:12px;background:rgba(16,185,129,.1);border-radius:var(--radius-md);color:#10b981;font-weight:600;margin-top:8px;">
+                🎉 You're on the list! We'll alert you at launch day.
+            </div>
+            <p class="text-muted" style="font-size:.75rem;margin-top:10px;margin-bottom:0;">Join <strong
+                    style="color:var(--text);">8,400+</strong> people already on the waitlist.</p>
+        </div>
+
+        <!-- Social links -->
+        <div class="mt-4 d-flex gap-3 justify-content-center">
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <p class="text-muted small mt-4">© 2026 AppZone. All rights reserved.</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Stars background
+        const starsContainer = document.getElementById('starsContainer');
+        for (let i = 0; i < 60; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            const size = Math.random() * 3 + 1;
+            star.style.cssText = `
+      width:${size}px;height:${size}px;
+      left:${Math.random() * 100}%;top:${Math.random() * 100}%;
+      --dur:${(Math.random() * 4 + 2).toFixed(1)}s;
+      --op:${(Math.random() * .5 + .2).toFixed(2)};
+      animation-delay:${(Math.random() * 4).toFixed(1)}s;
+    `;
+            starsContainer.appendChild(star);
+        }
+
+        // Countdown – target date: 60 days from now
+        const target = new Date();
+        target.setDate(target.getDate() + 60);
+        function updateCountdown() {
+            const diff = target - new Date();
+            if (diff <= 0) {
+                ['days', 'hrs', 'min', 'sec'].forEach(id => document.getElementById('cd-' + id).textContent = '00');
+                return;
+            }
+            const days = Math.floor(diff / 86400000);
+            const hrs = Math.floor((diff % 86400000) / 3600000);
+            const min = Math.floor((diff % 3600000) / 60000);
+            const sec = Math.floor((diff % 60000) / 1000);
+            const pad = n => String(n).padStart(2, '0');
+            document.getElementById('cd-days').textContent = pad(days);
+            document.getElementById('cd-hrs').textContent = pad(hrs);
+            document.getElementById('cd-min').textContent = pad(min);
+            document.getElementById('cd-sec').textContent = pad(sec);
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Waitlist
+        function handleWaitlist(e) {
+            e.preventDefault();
+            document.getElementById('waitlist-btn').textContent = 'Joining...';
+            setTimeout(() => {
+                document.getElementById('waitlist-success').style.display = 'block';
+                document.getElementById('waitlist-email').value = '';
+                document.getElementById('waitlist-btn').textContent = '✓ Done!';
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+

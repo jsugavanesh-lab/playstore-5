@@ -1,0 +1,454 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="AppZone Pricing – Choose a plan that fits your needs. Free, Pro, and Enterprise options for users and developers." />
+    <title>Pricing – AppZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="az-navbar navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="assets/img/icons/ico-verified.png" alt="AppZone"
+                        width="32" class="me-2">AppZone</a>
+                <div class="d-flex align-items-center gap-2 d-lg-none ms-auto">
+                    <button class="theme-toggle" aria-label="Toggle theme"></button>
+                    <button class="btn border-0 p-0" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i
+                            class="bi bi-list fs-4" style="color:var(--text)"></i></button>
+                </div>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto gap-1">
+ <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+ <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+ <li class="nav-item dropdown">
+ <a class="nav-link dropdown-toggle" href="#" role="button"
+ data-bs-toggle="dropdown">Apps</a>
+ <ul class="dropdown-menu border-0 shadow-lg"
+ style="background:var(--surface);border-radius:var(--radius-lg)!important;min-width:220px;padding:8px;">
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-education.png" alt="Education" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Education
+ Apps</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#info"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-news.png" alt="News" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Info &amp; News</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#entertain"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-games.png" alt="Entertainment" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Entertainment</a></li>
+ <li><a class="dropdown-item rounded-2" href="services.html#productivity"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-productivity.png" alt="Productivity" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Productivity</a>
+ </li>
+ </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="theme-toggle" aria-label="Toggle theme"></button>
+                        <a href="login.html"
+                            class="nav-auth-btn text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="border:2px solid var(--primary);color:var(--primary);font-size:.88rem;">Login</a>
+                        <a href="register.html"
+                            class="nav-auth-btn filled text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="background:var(--primary);color:#fff;border:2px solid var(--primary);font-size:.88rem;">Sign
+                            Up</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="offcanvas offcanvas-end az-offcanvas" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="28"
+                    class="me-2">AppZone</h5><button type="button" class="btn-close"
+                data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <nav>
+                <a href="index.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> Home 1</a>
+                <a href="home-2.html" class="nav-link d-block"><img src="assets/img/icons/ico-fast.png" width="18"
+                        class="me-2"> Home 2</a>
+                <a href="services.html" class="nav-link d-block"><img src="assets/img/icons/cat-productivity.png"
+                        width="18" class="me-2" loading="lazy"> Apps &amp; Services</a>
+                <a href="about.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> About</a>
+                <a href="blog.html" class="nav-link d-block"><img src="assets/img/icons/cat-news.png" width="18"
+                        class="me-2" loading="lazy"> Blog</a>
+                <a href="pricing.html" class="nav-link d-block active"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Pricing</a>
+                <a href="contact.html" class="nav-link d-block"><img src="assets/img/icons/ico-users.png" width="18"
+                        class="me-2" loading="lazy"> Contact</a>
+                <a href="dashboard.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Dashboard</a>
+                <hr style="border-color:var(--border);margin:16px 0;">
+                <div class="d-flex flex-column gap-2"><a href="login.html"
+                        class="btn-outline-custom text-center">Login</a><a href="register.html"
+                        class="btn-primary-custom text-center justify-content-center">Sign Up</a></div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-tag">💰 Simple Pricing</span>
+                <h1 class="mt-2">Plans for Everyone</h1>
+                <p class="text-muted mt-2 mx-auto" style="max-width:500px;">Whether you're a user discovering apps or a
+                    developer publishing them, we have a plan that fits your needs.</p>
+                <!-- Toggle -->
+                <div class="d-flex align-items-center justify-content-center gap-3 mt-4">
+                    <span style="font-weight:600;color:var(--text);">Monthly</span>
+                    <div class="form-check form-switch mb-0">
+                        <input class="form-check-input" type="checkbox" id="billingToggle"
+                            style="cursor:pointer;width:48px;height:24px;" onchange="toggleBilling(this)">
+                    </div>
+                    <span style="font-weight:600;color:var(--text);">Yearly <span class="tag tag-success"
+                            style="font-size:.7rem;">Save 20%</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- USER PLANS -->
+        <section>
+            <div class="container">
+                <div class="text-center mb-4 reveal">
+                    <span class="section-tag">For Users</span>
+                    <h2 class="section-title">Discover More, Pay Less</h2>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-4 col-lg-3 reveal">
+                        <div class="pricing-card">
+                            <h5 style="font-weight:800;margin-bottom:4px;">Free</h5>
+                            <p class="text-muted small mb-3">Perfect for casual app discovery</p>
+                            <div class="pricing-price">$<span class="monthly-price">0</span><span>/mo</span></div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Browse all apps</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 5 installs per month</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Basic search & filter</li>
+                                <li><i class="bi bi-x-circle" style="color:var(--text-light);"></i> Offline downloads
+                                </li>
+                                <li><i class="bi bi-x-circle" style="color:var(--text-light);"></i> Priority support
+                                </li>
+                            </ul>
+                            <a href="register.html" class="btn-outline-custom w-100 justify-content-center">Get
+                                Started</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-3 reveal delay-1">
+                        <div class="pricing-card featured">
+                            <div class="pricing-badge">Most Popular</div>
+                            <h5 style="font-weight:800;margin-bottom:4px;">Pro</h5>
+                            <p class="text-muted small mb-3">Best for power users</p>
+                            <div class="pricing-price">$<span class="monthly-price">9</span><span>.99/mo</span></div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Unlimited installs</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Offline downloads</li>
+                                <li><i class="bi bi-check-circle-fill"></i> AI recommendations</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Early access to apps</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Priority support</li>
+                            </ul>
+                            <a href="register.html" class="btn-primary-custom w-100 justify-content-center">Start Free
+                                Trial</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-3 reveal delay-2">
+                        <div class="pricing-card">
+                            <h5 style="font-weight:800;margin-bottom:4px;">Family</h5>
+                            <p class="text-muted small mb-3">Share with up to 5 members</p>
+                            <div class="pricing-price">$<span class="monthly-price">19</span><span>.99/mo</span></div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Everything in Pro</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 5 family accounts</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Parental controls</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Shared watchlists</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Dedicated support</li>
+                            </ul>
+                            <a href="register.html" class="btn-outline-custom w-100 justify-content-center">Get Family
+                                Plan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEVELOPER PLANS -->
+        <section style="background:var(--surface-2);">
+            <div class="container">
+                <div class="text-center mb-4 reveal">
+                    <span class="section-tag">For Developers</span>
+                    <h2 class="section-title">Publish and Grow</h2>
+                    <p class="section-subtitle center text-muted">List your app, reach millions, and keep 90% of
+                        revenue.</p>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-4 reveal">
+                        <div class="pricing-card">
+                            <h5 style="font-weight:800;margin-bottom:4px;">Indie</h5>
+                            <p class="text-muted small mb-3">For solo developers</p>
+                            <div class="pricing-price">$<span class="monthly-price">0</span><span>/mo</span></div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> List up to 3 apps</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Basic analytics</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 70% revenue share</li>
+                                <li><i class="bi bi-x-circle" style="color:var(--text-light);"></i> Featured placement
+                                </li>
+                                <li><i class="bi bi-x-circle" style="color:var(--text-light);"></i> A/B test screenshots
+                                </li>
+                            </ul>
+                            <a href="register.html" class="btn-outline-custom w-100 justify-content-center">Start
+                                Building</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal delay-1">
+                        <div class="pricing-card featured">
+                            <div class="pricing-badge">Recommended</div>
+                            <h5 style="font-weight:800;margin-bottom:4px;">Studio</h5>
+                            <p class="text-muted small mb-3">For growing studios</p>
+                            <div class="pricing-price">$<span class="monthly-price">49</span><span>/mo</span></div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Unlimited apps</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Advanced analytics</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 90% revenue share</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Featured placement</li>
+                                <li><i class="bi bi-check-circle-fill"></i> A/B test screenshots</li>
+                            </ul>
+                            <a href="register.html" class="btn-primary-custom w-100 justify-content-center">Start
+                                Studio</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal delay-2">
+                        <div class="pricing-card">
+                            <h5 style="font-weight:800;margin-bottom:4px;">Enterprise</h5>
+                            <p class="text-muted small mb-3">For large organizations</p>
+                            <div class="pricing-price" style="font-size:2rem;">Custom</div>
+                            <ul class="pricing-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Everything in Studio</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Dedicated account mgr</li>
+                                <li><i class="bi bi-check-circle-fill"></i> 90%+ revenue share</li>
+                                <li><i class="bi bi-check-circle-fill"></i> White-label options</li>
+                                <li><i class="bi bi-check-circle-fill"></i> SLA & compliance</li>
+                            </ul>
+                            <a href="contact.html" class="btn-outline-custom w-100 justify-content-center">Contact
+                                Sales</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section>
+            <div class="container">
+                <div class="text-center mb-4 reveal">
+                    <span class="section-tag">Feature Comparison</span>
+                    <h2 class="section-title">Compare Plans</h2>
+                </div>
+                <div class="dash-table-wrapper reveal" style="overflow-x:auto;">
+                    <table class="dash-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th class="text-center">Free</th>
+                                <th class="text-center" style="color:var(--primary);">Pro</th>
+                                <th class="text-center">Family</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Browse all apps</td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Monthly installs</td>
+                                <td class="text-center">5</td>
+                                <td class="text-center">Unlimited</td>
+                                <td class="text-center">Unlimited</td>
+                            </tr>
+                            <tr>
+                                <td>AI recommendations</td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Offline downloads</td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Early access</td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Family accounts</td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center">5 accounts</td>
+                            </tr>
+                            <tr>
+                                <td>Priority support</td>
+                                <td class="text-center"><i class="bi bi-x-circle" style="color:var(--text-light);"></i>
+                                </td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section style="background:var(--surface-2);">
+            <div class="container">
+                <div class="text-center mb-4 reveal">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="section-title">Pricing Questions Answered</h2>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion az-accordion" id="pricingFAQ">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header"><button class="accordion-button" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#pf1">Can I cancel anytime?</button>
+                                </h2>
+                                <div id="pf1" class="accordion-collapse collapse show" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body">Yes! You can cancel your subscription at any time. No
+                                        long-term contracts, no cancellation fees. You'll continue to have access until
+                                        the end of your billing period.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#pf2">Is there a free trial?</button>
+                                </h2>
+                                <div id="pf2" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body">Yes! The Pro plan comes with a 14-day free trial. No
+                                        credit card required. You'll only be charged at the end of the trial period if
+                                        you choose to continue.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#pf3">How does yearly billing
+                                        work?</button></h2>
+                                <div id="pf3" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body">Choosing yearly billing gives you a 20% discount
+                                        compared to monthly billing. You're billed once per year and get access for the
+                                        full 12 months upfront.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#pf4">What payment methods do you
+                                        accept?</button></h2>
+                                <div id="pf4" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body">We accept all major credit and debit cards (Visa,
+                                        MasterCard, Amex), PayPal, Apple Pay, Google Pay, and bank transfers for
+                                        enterprise plans.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section style="padding:60px 0;">
+            <div class="container text-center reveal">
+                <h2 class="section-title">Start Your Free Trial Today</h2>
+                <p class="section-subtitle center text-muted mb-4">No credit card required. Cancel anytime.</p>
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="register.html" class="btn-primary-custom" style="padding:14px 36px;">Get Started Free <i
+                            class="bi bi-arrow-right"></i></a>
+                    <a href="contact.html" class="btn-outline-custom" style="padding:14px 36px;">Talk to Sales</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="az-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32"
+                            class="me-2">AppZone</div>
+                    <p class="footer-desc">Your ultimate app discovery platform.</p>
+                    <div class="social-icons"><a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a><a
+                            href="#" class="social-icon"><i class="bi bi-facebook"></i></a><a href="#"
+                            class="social-icon"><i class="bi bi-instagram"></i></a><a href="#" class="social-icon"><i
+                                class="bi bi-linkedin"></i></a></div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="services.html">Apps</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Support</h6>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="404.html">404</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h6>Newsletter</h6>
+                    <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:14px;">Stay updated.</p>
+                    <form class="newsletter-form" onsubmit="return false;"><input type="email"
+                            placeholder="Your email" /><button type="submit"><i class="bi bi-send-fill"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2"><span>© 2026
+                    <strong>AppZone</strong>. All rights reserved.</span></div>
+        </div>
+    </footer>
+    <button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Yearly/monthly billing toggle
+        function toggleBilling(checkbox) {
+            const monthly = [0, 9.99, 19.99, 49];
+            const yearly = [0, 7.99, 15.99, 39];
+            const prices = checkbox.checked ? yearly : monthly;
+            document.querySelectorAll('.monthly-price').forEach((el, i) => {
+                if (prices[i] !== undefined) el.textContent = prices[i];
+            });
+        }
+    </script>
+</body>
+
+</html>

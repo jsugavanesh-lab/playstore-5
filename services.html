@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="AppZone Services – Browse Education, Information, Entertainment, and Productivity apps. Four categories, thousands of choices." />
+    <title>Apps &amp; Services – AppZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="loading">
+
+    <!-- Preloader -->
+    <div class="az-preloader">
+
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <header>
+        <nav class="az-navbar navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand py-0" href="index.html"
+                    style="color:var(--primary);font-weight:800;display:flex;align-items:center;">
+                    <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32" class="me-2">
+                    AppZone
+                </a>
+                <div class="d-flex align-items-center gap-2 d-lg-none ms-auto">
+                    <button class="theme-toggle" aria-label="Toggle theme"></button>
+                    <button class="btn border-0 p-0" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"><i
+                            class="bi bi-list fs-4" style="color:var(--text)"></i></button>
+                </div>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto gap-1">
+ <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+ <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+ <li class="nav-item dropdown">
+ <a class="nav-link dropdown-toggle active" href="#" role="button"
+ data-bs-toggle="dropdown">Apps</a>
+ <ul class="dropdown-menu border-0 shadow-lg"
+ style="background:var(--surface);border-radius:var(--radius-lg)!important;min-width:220px;padding:8px;">
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-education.png" alt="Education" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Education
+ Apps</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#info"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-news.png" alt="News" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Info &amp; News</a></li>
+ <li><a class="dropdown-item rounded-2 mb-1" href="services.html#entertain"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-games.png" alt="Games" width="16" class="me-1"
+ style="vertical-align:text-bottom;" loading="lazy"> Entertainment</a></li>
+ <li><a class="dropdown-item rounded-2" href="services.html#productivity"
+ style="color:var(--text);font-weight:500;padding:10px 14px;"><img src="assets/img/icons/cat-productivity.png" alt="Productivity" width="16"
+ class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Productivity</a>
+ </li>
+ </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="theme-toggle" aria-label="Toggle theme"></button>
+                        <a href="login.html"
+                            class="nav-auth-btn text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="border:2px solid var(--primary);color:var(--primary);font-size:.88rem;">Login</a>
+                        <a href="register.html"
+                            class="nav-auth-btn filled text-decoration-none px-3 py-2 rounded-pill fw-semibold"
+                            style="background:var(--primary);color:#fff;border:2px solid var(--primary);font-size:.88rem;">Sign
+                            Up</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="offcanvas offcanvas-end az-offcanvas" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title"><img src="assets/img/icons/ico-verified.png" alt="AppZone" width="34" class="me-2">AppZone</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <nav>
+                <a href="index.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> Home 1</a>
+                <a href="home-2.html" class="nav-link d-block"><img src="assets/img/icons/ico-fast.png" width="18"
+                        class="me-2"> Home 2</a>
+                <a href="services.html" class="nav-link d-block active"><img src="assets/img/icons/cat-productivity.png"
+                        width="18" class="me-2" loading="lazy"> Apps &amp; Services</a>
+                <a href="about.html" class="nav-link d-block"><img src="assets/img/icons/ico-verified.png" width="18"
+                        class="me-2"> About</a>
+                <a href="blog.html" class="nav-link d-block"><img src="assets/img/icons/cat-news.png" width="18"
+                        class="me-2" loading="lazy"> Blog</a>
+                <a href="pricing.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Pricing</a>
+                <a href="contact.html" class="nav-link d-block"><img src="assets/img/icons/ico-users.png" width="18"
+                        class="me-2" loading="lazy"> Contact</a>
+                <a href="dashboard.html" class="nav-link d-block"><img src="assets/img/icons/ico-picks.png" width="18"
+                        class="me-2" loading="lazy"> Dashboard</a>
+                <hr style="border-color:var(--border);margin:16px 0;">
+                <div class="d-flex flex-column gap-2">
+                    <a href="login.html" class="btn-outline-custom text-center">Login</a>
+                    <a href="register.html" class="btn-primary-custom text-center justify-content-center">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- Page Hero -->
+        <div class="page-hero">
+            <div class="container text-center">
+                <span class="section-tag">📱 Browse All Apps</span>
+                <h1 class="mt-2">Apps for Every Need</h1>
+                <p class="text-muted mt-2 mx-auto" style="max-width:540px;">Explore Education, News & Information,
+                    Entertainment, and Productivity apps — all hand-picked and verified.</p>
+            </div>
+        </div>
+
+        <!-- ===== CATEGORY TABS ===== -->
+        <section>
+            <div class="container">
+                <!-- Tab Buttons -->
+                <div class="d-flex gap-3 flex-wrap justify-content-center mb-5 reveal">
+                    <button class="service-tab-btn active" data-target="tab-edu" id="edu">
+                        <span><img src="assets/img/icons/cat-education.png" alt="Edu" width="24" class="me-1" loading="lazy"></span>
+                        Education
+                    </button>
+                    <button class="service-tab-btn" data-target="tab-info" id="info">
+                        <span><img src="assets/img/icons/cat-news.png" alt="News" width="24" class="me-1" loading="lazy"></span> News
+                        &amp; Info
+                    </button>
+                    <button class="service-tab-btn" data-target="tab-entertain" id="entertain">
+                        <span><img src="assets/img/icons/cat-games.png" alt="Entertain" width="24" class="me-1" loading="lazy"></span>
+                        Entertainment
+                    </button>
+                    <button class="service-tab-btn" data-target="tab-productivity" id="productivity">
+                        <span><img src="assets/img/icons/cat-productivity.png" alt="Prod" width="24"
+                                class="me-1" loading="lazy"></span> Productivity
+                    </button>
+                </div>
+
+                <!-- TAB: Education -->
+                <div id="tab-edu" class="service-tab-content active">
+                    <div class="row g-4 mb-4">
+                        <div class="col-12 reveal">
+                            <div class="az-card"
+                                style="background:linear-gradient(135deg,rgba(var(--primary-rgb),.08),rgba(var(--secondary-rgb),.04));border-left:4px solid var(--primary);display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+                                <div style="flex-shrink:0;"><img src="assets/img/icons/cat-edu-banner.png"
+                                        alt="Education Image" width="80" height="80"
+                                        style="border-radius: var(--radius-md); object-fit: cover; box-shadow: var(--shadow-sm);" loading="lazy">
+                                </div>
+                                <div>
+                                    <h3 style="font-weight:800;">Education Apps</h3>
+                                    <p class="text-muted mb-0">Learn anything, anywhere. From school subjects to
+                                        professional skills, our education category has it all.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-edulearn.png" alt="EduLearn" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">EduLearn Pro</div>
+                                <div class="app-cat">K-12 · Learning</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.5 (12K)</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-1">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-linguafast.png" alt="LinguaFast"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">LinguaFast</div>
+                                <div class="app-cat">Language Learning</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>4.8 (22K)</span></div>
+                                <div class="app-price">Free · $9.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-2">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-sciencelab.png" alt="ScienceLab"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">ScienceLab</div>
+                                <div class="app-cat">Science · STEM</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.2 (8K)</span></div>
+                                <div class="app-price">$2.99</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-artmaster.png" alt="ArtMaster"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">ArtMaster</div>
+                                <div class="app-cat">Creative Arts</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.6 (6K)</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-mathgenius.png" alt="MathGenius"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">MathGenius</div>
+                                <div class="app-cat">Mathematics</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.0 (4K)</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-1">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-readmore.png" alt="ReadMore" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">ReadMore</div>
+                                <div class="app-cat">Reading · Books</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.4 (9K)</span></div>
+                                <div class="app-price">$1.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-2">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-brainquest.png" alt="BrainQuest"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">BrainQuest</div>
+                                <div class="app-cat">Brain Training</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>4.9 (31K)</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3 reveal delay-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-skillpeak.png" alt="SkillPeak"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">SkillPeak</div>
+                                <div class="app-cat">Professional Skills</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.7 (15K)</span></div>
+                                <div class="app-price">$14.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: News & Info -->
+                <div id="tab-info" class="service-tab-content">
+                    <div class="row g-4 mb-4">
+                        <div class="col-12">
+                            <div class="az-card"
+                                style="background:linear-gradient(135deg,rgba(253,126,20,.08),rgba(245,158,11,.04));border-left:4px solid #fd7e14;display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+                                <div style="flex-shrink:0;"><img src="assets/img/icons/cat-news-banner.png"
+                                        alt="News Image" width="80" height="80"
+                                        style="border-radius: var(--radius-md); object-fit: cover; box-shadow: var(--shadow-sm);" loading="lazy">
+                                </div>
+                                <div>
+                                    <h3 style="font-weight:800;">News &amp; Information Apps</h3>
+                                    <p class="text-muted mb-0">Stay informed with the world's best news, weather,
+                                        finance, and information apps.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-newsfirst.png" alt="NewsFirst"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">NewsFirst</div>
+                                <div class="app-cat">News · Global</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i
+                                        class="bi bi-star"></i><span>3.5</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-livepulse.png" alt="LivePulse"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">LivePulse</div>
+                                <div class="app-cat">Live News</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.1</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-weathernow.png" alt="WeatherNow"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">WeatherNow</div>
+                                <div class="app-cat">Weather · Forecast</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>4.9</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-stockwatch.png" alt="StockWatch"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">StockWatch</div>
+                                <div class="app-cat">Finance · Markets</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.6</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-digestdaily.png" alt="Digest Daily"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">Digest Daily</div>
+                                <div class="app-cat">Curated News</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.0</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-wikiworld.png" alt="WikiWorld"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">WikiWorld</div>
+                                <div class="app-cat">Knowledge Base</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.7</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-podhub.png" alt="PodHub" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">PodHub</div>
+                                <div class="app-cat">Podcasts · Audio</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.3</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-datawatch.png" alt="DataWatch"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">DataWatch</div>
+                                <div class="app-cat">Data · Analytics</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.5</span></div>
+                                <div class="app-price">$3.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: Entertainment -->
+                <div id="tab-entertain" class="service-tab-content">
+                    <div class="row g-4 mb-4">
+                        <div class="col-12">
+                            <div class="az-card"
+                                style="background:linear-gradient(135deg,rgba(0,206,255,.08),rgba(253,121,168,.04));border-left:4px solid var(--secondary);display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+                                <div style="flex-shrink:0;"><img src="assets/img/icons/cat-entertain-banner.png"
+                                        alt="Entertainment Image" width="80" height="80"
+                                        style="border-radius: var(--radius-md); object-fit: cover; box-shadow: var(--shadow-sm);" loading="lazy">
+                                </div>
+                                <div>
+                                    <h3 style="font-weight:800;">Entertainment Apps</h3>
+                                    <p class="text-muted mb-0">Games, streaming, music, and more. Entertainment without
+                                        limits.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-pixelrush.png" alt="PixelRush"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">PixelRush</div>
+                                <div class="app-cat">Games · Action</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>5.0</span></div>
+                                <div class="app-price">$2.99</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-streammax.png" alt="StreamMax"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">StreamMax</div>
+                                <div class="app-cat">Video Streaming</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>5.0</span></div>
+                                <div class="app-price">$7.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-beatwave.png" alt="BeatWave" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">BeatWave</div>
+                                <div class="app-cat">Music Streaming</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.6</span></div>
+                                <div class="app-price">Free · $4.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-chessking.png" alt="ChessKing"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">ChessKing</div>
+                                <div class="app-cat">Strategy Games</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.6</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-aimlab.png" alt="AimLab" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">AimLab</div>
+                                <div class="app-cat">Skill Training</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.3</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-dramavault.png" alt="DramaVault"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">DramaVault</div>
+                                <div class="app-cat">Drama · Shows</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.8</span></div>
+                                <div class="app-price">$5.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-snapedit.png" alt="SnapEdit" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">SnapEdit</div>
+                                <div class="app-cat">Photo Editing</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>5.0</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-eventup.png" alt="EventUp" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">EventUp</div>
+                                <div class="app-cat">Events &amp; Shows</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.2</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: Productivity -->
+                <div id="tab-productivity" class="service-tab-content">
+                    <div class="row g-4 mb-4">
+                        <div class="col-12">
+                            <div class="az-card"
+                                style="background:linear-gradient(135deg,rgba(253,121,168,.08),rgba(108,92,231,.04));border-left:4px solid var(--tertiary);display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+                                <div style="flex-shrink:0;"><img src="assets/img/icons/cat-prod-banner.png"
+                                        alt="Productivity Image" width="80" height="80"
+                                        style="border-radius: var(--radius-md); object-fit: cover; box-shadow: var(--shadow-sm);" loading="lazy">
+                                </div>
+                                <div>
+                                    <h3 style="font-weight:800;">Productivity Apps</h3>
+                                    <p class="text-muted mb-0">Work smarter, not harder. Task management, collaboration,
+                                        and focus tools for peak performance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-taskmaster.png" alt="TaskMaster"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">TaskMaster</div>
+                                <div class="app-cat">Task Management</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.0</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-datasync.png" alt="DataSync" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">DataSync</div>
+                                <div class="app-cat">Business · Analytics</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.2</span></div>
+                                <div class="app-price">$4.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-focusflow.png" alt="FocusFlow"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">FocusFlow</div>
+                                <div class="app-cat">Focus · Mindfulness</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.7</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-clouddrive.png" alt="CloudDrive Pro"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">CloudDrive Pro</div>
+                                <div class="app-cat">Cloud Storage</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>4.9</span></div>
+                                <div class="app-price">Free · $2.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-teamchat.png" alt="TeamChat" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">TeamChat</div>
+                                <div class="app-cat">Collaboration</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.5</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-notevault.png" alt="NoteVault"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">NoteVault</div>
+                                <div class="app-cat">Note Taking</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star"></i><span>4.1</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-timetrack.png" alt="TimeTrack"
+                                    class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">TimeTrack</div>
+                                <div class="app-cat">Time Management</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><span>4.8</span></div>
+                                <div class="app-price">Free · $1.99/mo</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="app-card">
+                                <img src="assets/img/icons/app-mailflow.png" alt="MailFlow" class="app-icon shadow-sm" loading="lazy">
+                                <div class="app-name">MailFlow</div>
+                                <div class="app-cat">Email Management</div>
+                                <div class="app-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><span>4.6</span></div>
+                                <div class="app-price">Free</div><a href="service-details.html"
+                                    class="btn-primary-custom mt-3 w-100 justify-content-center"
+                                    style="padding:8px;">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section style="padding:60px 0;background:var(--surface);">
+            <div class="container">
+                <div class="reveal"
+                    style="background:linear-gradient(135deg,var(--primary) 0%,#a29bfe 50%,var(--secondary) 100%);border-radius:var(--radius-xl);padding:56px 40px;text-align:center;position:relative;overflow:hidden;">
+                    <span class="section-tag d-inline-flex align-items-center gap-2"
+                        style="background:rgba(255,255,255,.2);color:#fff;">
+                        <img src="assets/img/icons/ico-fast.png" width="16" alt=""
+                            style="filter:brightness(0) invert(1);"> Start Today
+                    </span>
+                    <img src="assets/img/icons/ico-star.png" alt=""
+                        style="position:absolute;top:20px;left:20px;width:40px;opacity:.2;" loading="lazy">
+                    <img src="assets/img/icons/ico-rocket.png" alt=""
+                        style="position:absolute;bottom:20px;right:20px;width:40px;opacity:.2;" loading="lazy">
+                    <h2 style="color:#fff;font-weight:800;">Can't Find Your App?</h2>
+                    <p style="color:rgba(255,255,255,.8);margin-bottom:24px;">Submit your app and join 50,000+
+                        developers already on AppZone.</p>
+                    <a href="register.html" class="btn-primary-custom"
+                        style="background:#fff;color:var(--primary);border-color:#fff;">Submit Your App <i
+                            class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="az-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand"
+                        style="color:var(--primary);font-weight:800;font-size:1.5rem;display:flex;align-items:center;margin-bottom:1rem;">
+                        <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="32" class="me-2">
+                        AppZone
+                    </div>
+                    <p class="footer-desc">Your ultimate app discovery platform.</p>
+                    <div class="social-icons"><a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a><a
+                            href="#" class="social-icon"><i class="bi bi-facebook"></i></a><a href="#"
+                            class="social-icon"><i class="bi bi-instagram"></i></a><a href="#" class="social-icon"><i
+                                class="bi bi-linkedin"></i></a></div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>Support</h6>
+                    <ul>
+                        <li><a href="service-details.html">App Details</a></li>
+                        <li><a href="404.html">404</a></li>
+                        <li><a href="coming-soon.html">Coming Soon</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h6>Newsletter</h6>
+                    <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:14px;">Stay updated with the latest
+                        apps.</p>
+                    <form class="newsletter-form" onsubmit="return false;"><input type="email"
+                            placeholder="Your email" /><button type="submit"><i class="bi bi-send-fill"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2"><span>© 2026
+                    <strong>AppZone</strong>. All rights reserved.</span>
+                <div class="d-flex gap-3"><a href="#" style="color:var(--text-muted);font-size:.82rem;">Privacy</a><a
+                        href="#" style="color:var(--text-muted);font-size:.82rem;">Terms</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js" defer></script>
+    <script>
+        // Auto-activate tab from hash
+        const hash = location.hash.replace('#', '');
+        if (['info', 'entertain', 'productivity'].includes(hash)) {
+            document.querySelector(`[data-target="tab-${hash}"]`)?.click();
+        }
+    </script>
+</body>
+
+</html>

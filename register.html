@@ -1,0 +1,350 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Create your AppZone account – Join 150M+ users and discover the best apps." />
+    <title>Sign Up – AppZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>
+        .step-indicator {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            margin-bottom: 28px;
+            width: 100%;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+
+        .step-dot {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--surface-2);
+            border: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .82rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+            transition: var(--transition);
+        }
+
+        .step.active .step-dot,
+        .step.done .step-dot {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+        }
+
+        .step-line {
+            flex: 1;
+            height: 2px;
+            background: var(--border);
+            margin: 0 4px;
+        }
+
+        .step.done+.step .step-line,
+        .step.done .step-line {
+            background: var(--primary);
+        }
+
+        .step-label {
+            font-size: .72rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            position: absolute;
+            top: 36px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+        }
+
+        .step.active .step-label {
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="auth-page" style="flex-direction:row-reverse;">
+        <!-- Visual panel (right) -->
+        <div class="auth-visual">
+            <div style="text-align:center;">
+                <a href="index.html" class="auth-logo text-decoration-none justify-content-center">
+                    <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="44" class="me-2">
+                    AppZone
+                </a>
+                <p class="auth-tagline mt-3">Join the world's fastest growing app marketplace. Start for free — forever.
+                </p>
+
+                <!-- Benefits list -->
+                <div
+                    style="margin-top:32px;text-align:left;display:flex;flex-direction:column;gap:16px;max-width:260px;margin-inline:auto;">
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <img src="assets/img/icons/cat-productivity.png" alt="" width="36" loading="lazy">
+                        <div>
+                            <div style="color:#fff;font-weight:700;font-size:.88rem;">2.5M+ Apps Available</div>
+                            <div style="color:rgba(255,255,255,.6);font-size:.75rem;">Every category imaginable</div>
+                        </div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <img src="assets/img/icons/ico-verified.png" alt="" width="36">
+                        <div>
+                            <div style="color:#fff;font-weight:700;font-size:.88rem;">100% Verified & Safe</div>
+                            <div style="color:rgba(255,255,255,.6);font-size:.75rem;">Every app security-checked</div>
+                        </div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <img src="assets/img/icons/cat-productivity.png" alt="" width="36" loading="lazy">
+                        <div>
+                            <div style="color:#fff;font-weight:700;font-size:.88rem;">Free Forever Plan</div>
+                            <div style="color:rgba(255,255,255,.6);font-size:.75rem;">No credit card required</div>
+                        </div>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <img src="assets/img/icons/ico-picks.png" alt="" width="36" loading="lazy">
+                        <div>
+                            <div style="color:#fff;font-weight:700;font-size:.88rem;">AI-Powered Picks</div>
+                            <div style="color:rgba(255,255,255,.6);font-size:.75rem;">Apps tailored just for you</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social proof -->
+                <div
+                    style="margin-top:32px;background:rgba(255,255,255,.1);border-radius:14px;padding:16px;border:1px solid rgba(255,255,255,.15);">
+                    <div style="color:#fff;font-weight:700;margin-bottom:4px;">"Joined AppZone 3 months ago. Best
+                        decision I made this year!"</div>
+                    <div style="color:rgba(255,255,255,.6);font-size:.78rem;">— Priya M., Software Engineer</div>
+                    <div style="color:#f59e0b;font-size:.88rem;margin-top:6px;">★★★★★</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form panel (left) -->
+        <div class="auth-form-panel">
+            <div class="auth-form-inner">
+                <!-- Mobile logo -->
+                <a href="index.html" class="auth-logo-mobile text-decoration-none">
+                    <img src="assets/img/icons/ico-verified.png" alt="AppZone" width="36" class="me-2">
+                    AppZone
+                </a>
+
+                <!-- Theme toggle -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h4 style="font-weight:900;margin-bottom:4px;">Create Account ✨</h4>
+                        <p class="text-muted small mb-0">Join 150M+ users on AppZone</p>
+                    </div>
+                    <button class="theme-toggle" aria-label="Toggle theme"></button>
+                </div>
+
+                <!-- Step indicator -->
+                <div class="step-indicator" style="margin-bottom:36px;">
+                    <div class="step active" id="step1">
+                        <div class="step-dot" style="position:relative;">1<span class="step-label">Account</span></div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step" id="step2">
+                        <div class="step-dot" style="position:relative;">2<span class="step-label">Profile</span></div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step" id="step3">
+                        <div class="step-dot" style="position:relative;">3<span class="step-label">Done</span></div>
+                    </div>
+                </div>
+
+                <!-- Step 1: Account -->
+                <div id="panel-step1">
+                    <!-- Social Auth -->
+                    <div class="social-auth mb-3">
+                        <button class="social-auth-btn"><i class="bi bi-google" style="color:#ea4335;"></i>
+                            Google</button>
+                        <button class="social-auth-btn"><i class="bi bi-apple" style="color:var(--text);"></i>
+                            Apple</button>
+                        <button class="social-auth-btn"><i class="bi bi-github" style="color:var(--text);"></i>
+                            GitHub</button>
+                    </div>
+                    <div class="or-divider">or continue with email</div>
+
+                    <div class="input-group-custom">
+                        <i class="bi bi-envelope field-icon"></i>
+                        <input type="email" id="reg-email" class="az-form-control" placeholder="Email address" />
+                    </div>
+                    <div class="input-group-custom">
+                        <i class="bi bi-lock field-icon"></i>
+                        <input type="password" id="reg-pass" class="az-form-control" placeholder="Create password" />
+                        <i class="bi bi-eye toggle-password"></i>
+                    </div>
+                    <!-- Password strength -->
+                    <div style="margin-bottom:16px;">
+                        <div style="display:flex;gap:4px;margin-bottom:4px;">
+                            <div class="strength-bar"
+                                style="flex:1;height:4px;border-radius:2px;background:var(--border);"></div>
+                            <div class="strength-bar"
+                                style="flex:1;height:4px;border-radius:2px;background:var(--border);"></div>
+                            <div class="strength-bar"
+                                style="flex:1;height:4px;border-radius:2px;background:var(--border);"></div>
+                            <div class="strength-bar"
+                                style="flex:1;height:4px;border-radius:2px;background:var(--border);"></div>
+                        </div>
+                        <div id="strength-label" style="font-size:.75rem;color:var(--text-muted);">Enter a password to
+                            check strength</div>
+                    </div>
+                    <div class="input-group-custom">
+                        <i class="bi bi-lock-fill field-icon"></i>
+                        <input type="password" id="reg-confirm" class="az-form-control"
+                            placeholder="Confirm password" />
+                        <i class="bi bi-eye toggle-password"></i>
+                    </div>
+                    <label
+                        style="display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:var(--text-muted);cursor:pointer;margin-bottom:20px;">
+                        <input type="checkbox" id="reg-agree"
+                            style="accent-color:var(--primary);width:16px;height:16px;flex-shrink:0;margin-top:2px;">
+                        I agree to the <a href="#" style="color:var(--primary);margin:0 2px;">Terms of Service</a> and
+                        <a href="#" style="color:var(--primary);margin:0 2px;">Privacy Policy</a>
+                    </label>
+                    <button class="btn-primary-custom w-100 justify-content-center" style="padding:13px;"
+                        onclick="goToStep2()">
+                        Continue <i class="bi bi-arrow-right-circle-fill"></i>
+                    </button>
+                </div>
+
+                <!-- Step 2: Profile -->
+                <div id="panel-step2" style="display:none;">
+                    <div class="input-group-custom">
+                        <i class="bi bi-person field-icon"></i>
+                        <input type="text" class="az-form-control" placeholder="First name" />
+                    </div>
+                    <div class="input-group-custom">
+                        <i class="bi bi-person field-icon"></i>
+                        <input type="text" class="az-form-control" placeholder="Last name" />
+                    </div>
+                    <div style="margin-bottom:16px;">
+                        <label class="form-label-custom">I am a:</label>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <label style="flex:1;min-width:100px;"><input type="radio" name="usertype" value="user"
+                                    style="accent-color:var(--primary);"> <span
+                                    style="font-size:.88rem;color:var(--text);">📱 App User</span></label>
+                            <label style="flex:1;min-width:100px;"><input type="radio" name="usertype" value="dev"
+                                    style="accent-color:var(--primary);"> <span
+                                    style="font-size:.88rem;color:var(--text);">⚡ Developer</span></label>
+                        </div>
+                    </div>
+                    <div style="margin-bottom:20px;">
+                        <label class="form-label-custom">Interests (pick any)</label>
+                        <div class="d-flex gap-2 flex-wrap">
+                            <span class="tag tag-primary" style="cursor:pointer;padding:6px 14px;"><img src="assets/img/icons/cat-games.png" alt="Games" width="16" class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Games</span>
+                            <span class="tag tag-secondary" style="cursor:pointer;padding:6px 14px;"><img src="assets/img/icons/cat-education.png" alt="Education" width="16" class="me-1" style="vertical-align:text-bottom;" loading="lazy"> Education</span>
+                            <span class="tag"
+                                style="cursor:pointer;padding:6px 14px;background:rgba(var(--tertiary-rgb),.1);color:var(--tertiary);">🎵
+                                Music</span>
+                            <span class="tag"
+                                style="cursor:pointer;padding:6px 14px;background:rgba(16,185,129,.1);color:#10b981;">💪
+                                Health</span>
+                            <span class="tag"
+                                style="cursor:pointer;padding:6px 14px;background:rgba(253,126,20,.1);color:#fd7e14;">📰
+                                News</span>
+                            <span class="tag"
+                                style="cursor:pointer;padding:6px 14px;background:rgba(var(--primary-rgb),.1);color:var(--primary);">⚡
+                                Productivity</span>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn-outline-custom" style="flex:1;justify-content:center;padding:12px;"
+                            onclick="goToStep1()"><i class="bi bi-arrow-left"></i> Back</button>
+                        <button class="btn-primary-custom" style="flex:2;justify-content:center;padding:12px;"
+                            onclick="goToStep3()">Create Account <i class="bi bi-arrow-right-circle-fill"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Success -->
+                <div id="panel-step3" style="display:none;text-align:center;">
+                    <div style="font-size:4rem;margin-bottom:16px;animation:float 3s ease-in-out infinite;">🎉</div>
+                    <h4 style="font-weight:900;margin-bottom:8px;">You're All Set!</h4>
+                    <p class="text-muted mb-4">Welcome to AppZone. Your account has been created successfully.</p>
+                    <a href="index.html" class="btn-primary-custom w-100 justify-content-center"
+                        style="padding:13px;">Start Exploring Apps <i class="bi bi-arrow-right-circle-fill"></i></a>
+                    <a href="dashboard.html" class="btn-outline-custom w-100 justify-content-center mt-2"
+                        style="padding:13px;">Go to Dashboard</a>
+                </div>
+
+                <p class="text-center text-muted small mt-4">
+                    Already have an account? <a href="login.html" style="font-weight:700;color:var(--primary);">Sign
+                        In</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        function goToStep2() {
+            document.getElementById('panel-step1').style.display = 'none';
+            document.getElementById('panel-step2').style.display = 'block';
+            document.getElementById('step1').classList.add('done');
+            document.getElementById('step2').classList.add('active');
+        }
+        function goToStep1() {
+            document.getElementById('panel-step2').style.display = 'none';
+            document.getElementById('panel-step1').style.display = 'block';
+            document.getElementById('step1').classList.remove('done');
+            document.getElementById('step2').classList.remove('active');
+        }
+        function goToStep3() {
+            document.getElementById('panel-step2').style.display = 'none';
+            document.getElementById('panel-step3').style.display = 'block';
+            document.getElementById('step2').classList.add('done');
+            document.getElementById('step3').classList.add('active');
+        }
+
+        // Password strength
+        const passInput = document.getElementById('reg-pass');
+        const bars = document.querySelectorAll('.strength-bar');
+        const label = document.getElementById('strength-label');
+        if (passInput) {
+            passInput.addEventListener('input', function () {
+                const v = this.value;
+                let strength = 0;
+                if (v.length >= 8) strength++;
+                if (/[A-Z]/.test(v)) strength++;
+                if (/[0-9]/.test(v)) strength++;
+                if (/[^A-Za-z0-9]/.test(v)) strength++;
+                const colors = ['#ef4444', '#f59e0b', '#10b981', '#6C5CE7'];
+                const labels = ['Weak', 'Fair', 'Good', 'Strong'];
+                bars.forEach((b, i) => { b.style.background = i < strength ? colors[strength - 1] : 'var(--border)'; });
+                label.textContent = strength ? labels[strength - 1] + ' password' : 'Enter a password';
+                label.style.color = strength ? colors[strength - 1] : 'var(--text-muted)';
+            });
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
